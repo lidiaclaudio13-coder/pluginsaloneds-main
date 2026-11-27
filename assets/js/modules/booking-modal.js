@@ -1,3 +1,5 @@
+6. assets/js/modules/booking-modal.js
+
 'use strict';
 
 import { apiFetch, showToast } from '../app.js?ver=3.5.0';
