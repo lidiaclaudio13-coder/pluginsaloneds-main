@@ -1,3 +1,5 @@
+7. assets/js/modules/clients.js
+
 'use strict';
 
 import { apiFetch, showToast } from '../app.js?ver=3.5.0';
