@@ -1,3 +1,5 @@
+3. assets/js/app.js
+
 'use strict';
 
 import { renderActivateScreen, renderAuthScreen, renderProfileView } from './modules/auth.js?ver=3.5.0';
