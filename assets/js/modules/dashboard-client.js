@@ -1,3 +1,5 @@
+8. assets/js/modules/dashboard-client.js
+
 'use strict';
 
 import { apiFetch, navigateTo, showToast } from '../app.js?ver=3.5.0';
