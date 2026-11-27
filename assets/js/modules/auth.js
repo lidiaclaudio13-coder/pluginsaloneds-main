@@ -1,3 +1,5 @@
+5. assets/js/modules/auth.js
+
 'use strict';
 
 import { apiFetch, showToast } from '../app.js?ver=3.5.0';
